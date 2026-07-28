@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Neutral dark tile — deliberately not Slack's aubergine or logo marks, so the
+       listing can't be read as official. -->
+  <rect width="128" height="128" rx="26" fill="#1d1c1d"/>
+
+  <!-- Browser window: outer frame plus a filled title bar. The solid bar is what makes
+       this read as a window rather than a folder or a briefcase, and it survives 16px. -->
+  <rect x="18" y="26" width="92" height="76" rx="10" fill="none" stroke="#ffffff" stroke-width="7"/>
+  <path d="M21.5 40 h85 v-4 a10 10 0 0 0 -10 -10 h-65 a10 10 0 0 0 -10 10 z" fill="#ffffff"/>
+
+  <!-- Close mark in the page area. -->
+  <g stroke="#ffffff" stroke-width="11" stroke-linecap="round">
+    <line x1="52" y1="60" x2="76" y2="84"/>
+    <line x1="76" y1="60" x2="52" y2="84"/>
+  </g>
+</svg>

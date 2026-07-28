@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280">
+  <!-- Small promo tile, 440x280, full bleed. Neutral palette on purpose: no Slack
+       branding, colors, or logo shapes anywhere in the listing artwork. -->
+  <rect width="440" height="280" fill="#f4f4f5"/>
+  <rect x="0" y="0" width="440" height="8" fill="#1d1c1d"/>
+
+  <!-- Product icon, reused from icon.svg. -->
+  <g transform="translate(40,52) scale(0.72)">
+    <rect width="128" height="128" rx="26" fill="#1d1c1d"/>
+    <rect x="18" y="26" width="92" height="76" rx="10" fill="none" stroke="#ffffff" stroke-width="7"/>
+    <path d="M21.5 40 h85 v-4 a10 10 0 0 0 -10 -10 h-65 a10 10 0 0 0 -10 10 z" fill="#ffffff"/>
+    <g stroke="#ffffff" stroke-width="11" stroke-linecap="round">
+      <line x1="52" y1="60" x2="76" y2="84"/>
+      <line x1="76" y1="60" x2="52" y2="84"/>
+    </g>
+  </g>
+
+  <text x="150" y="106" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1d1c1d">Permalink Tab</text>
+  <text x="150" y="140" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1d1c1d">Auto Closer</text>
+  <text x="150" y="171" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#616061">for Slack</text>
+
+  <text x="150" y="212" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#616061">Kills the tab left behind when a</text>
+  <text x="150" y="232" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#616061">link opens the desktop app.</text>
+</svg>

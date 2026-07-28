@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Countdown notice — screenshot source</title>
+    <style>
+      /* Neutral stand-in page. Deliberately does NOT imitate Slack's interface or use any
+         Slack branding — this exists only to show the extension's own countdown notice at
+         the size and position it actually appears. */
+      html, body { margin: 0; height: 100%; }
+      body {
+        background: #f4f4f5;
+        font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #616061;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .plate { text-align: center; max-width: 520px; }
+      .plate h1 { font-size: 20px; color: #1d1c1d; font-weight: 600; margin: 0 0 8px; }
+      .plate p { margin: 0; }
+      .url {
+        display: inline-block;
+        margin-top: 22px;
+        padding: 7px 12px;
+        border-radius: 6px;
+        background: #e8e8ea;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12.5px;
+        color: #3f3f46;
+      }
+
+      /* Copied verbatim from content.js so the notice renders exactly as shipped. */
+      #slack-auto-closer-banner {
+        position: fixed;
+        z-index: 2147483647;
+        top: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 14px;
+        border-radius: 8px;
+        background: #1d1c1d;
+        color: #fff;
+        font: 14px/1.3 -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      }
+      #slack-auto-closer-banner button {
+        cursor: pointer;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        background: transparent;
+        color: #fff;
+        border-radius: 6px;
+        padding: 4px 10px;
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="slack-auto-closer-banner" role="status">
+      <span>Closing this tab in 4s</span>
+      <button>Keep tab</button>
+    </div>
+
+    <div class="plate">
+      <h1>The link opened in the desktop app</h1>
+      <p>This tab did its job. The extension closes it and puts you back where you were.</p>
+      <div class="url">…/archives/C08V4A35F4L/p1784589873388449</div>
+    </div>
+  </body>
+</html>

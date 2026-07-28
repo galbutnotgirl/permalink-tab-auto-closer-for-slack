@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Options — screenshot source</title>
+    <style>
+      /* Same markup and CSS as options.html, with the two fields pre-filled and no script,
+         so it renders standalone for a screenshot. Keep in sync with options.html. */
+      html, body { margin: 0; height: 100%; background: #f4f4f5; }
+      .frame {
+        width: 640px;
+        margin: 0 auto;
+        background: #fff;
+        min-height: 100%;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.06);
+      }
+      .inner {
+        font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 0;
+        padding: 40px 48px;
+        max-width: 460px;
+        color: #1d1c1d;
+      }
+      h1 { font-size: 17px; margin: 0 0 18px; }
+      label { display: block; margin: 14px 0 4px; font-weight: 600; }
+      input[type="number"] { width: 100%; padding: 6px 8px; font: inherit; }
+      .row { display: flex; align-items: center; gap: 8px; }
+      .row label { margin: 0; font-weight: 400; }
+      .hint { color: #616061; font-size: 12px; margin-top: 4px; }
+      button { margin-top: 20px; padding: 7px 14px; font: inherit; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="inner">
+        <h1>Permalink Tab Auto Closer for Slack</h1>
+
+        <div class="row">
+          <input type="checkbox" id="enabled" checked />
+          <label for="enabled">Auto-close Slack permalink tabs</label>
+        </div>
+
+        <label for="delaySeconds">Close the tab after</label>
+        <input type="number" id="delaySeconds" value="5" min="0" step="1" />
+        <div class="hint">
+          Seconds. Default 5. A banner counts down and can be cancelled with
+          &ldquo;Keep tab&rdquo;.
+        </div>
+
+        <button id="save">Save</button>
+      </div>
+    </div>
+  </body>
+</html>
