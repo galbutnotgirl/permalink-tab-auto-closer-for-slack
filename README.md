@@ -102,13 +102,18 @@ Right-click the extension → **Options**, or `chrome://extensions` → Details 
 
 Everything needed is prepared in `store-assets/`:
 
-- [`DEVELOPER-ACCOUNT-SETUP.md`](store-assets/DEVELOPER-ACCOUNT-SETUP.md) — account
-  registration, 2-Step Verification, the $5 fee, trader status, submission
 - [`STORE-LISTING.md`](store-assets/STORE-LISTING.md) — paste-ready name, summary,
   description, category, single-purpose statement, permission justifications, disclaimer
-- `permalink-tab-auto-closer-for-slack-v1.1.2.zip` (parent folder) — the upload package
-- `icons/icon128.png` — store icon
+- `store-icon-128.png` — store icon (96×96 artwork on a 128×128 canvas, as the store
+  requires; the full-bleed `icons/icon128.png` is for the toolbar and is rejected here)
+- `promo-small-440x280.png` — small promo tile
 - `screenshot-1-countdown.png`, `screenshot-2-options.png` — 1280×800
+
+Build the upload ZIP with:
+
+```bash
+zip -r -X permalink-tab-auto-closer-for-slack.zip manifest.json background.js content.js options.html options.js icons
+```
 
 **Screenshot caveat:** both were rendered from `demo-banner.html` / `demo-options.html`,
 which reuse the shipped CSS but are not captures of the extension running live. The options
